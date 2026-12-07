@@ -25,6 +25,3 @@ add()                   # count bdhega because global variable is being accessed
 print( count)
 
 
-#  global problem 
-print()
-print("---global problem---  : ")
